@@ -49,3 +49,9 @@ Install required libraries:
 
 ```bash
 pip install pandas numpy scikit-learn
+```
+
+## 2. Running
+
+```bash
+python main.py
